@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d18">
+  <title>مدار ۱ | آرشیو کلاس استاد شیرازی</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+    :root{--bg:#080d18;--panel:#101a2b;--panel2:#142238;--line:rgba(148,181,226,.13);--text:#f4f7ff;--muted:#91a2bc;--blue:#48a8ff;--cyan:#5ee7f5}
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(ellipse at 85% 0%,rgba(30,111,190,.18),transparent 35%),radial-gradient(ellipse at 5% 35%,rgba(26,75,139,.13),transparent 32%),var(--bg);color:var(--text);font-family:'Vazirmatn',Tahoma,sans-serif;min-height:100vh}
+    .wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+    header{padding:27px 0 18px;border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:15px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.3px}
+    .logo{width:43px;height:43px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(145deg,#53baff,#1765cf);box-shadow:0 8px 28px #1688ff35;font-size:23px}
+    .brand small{display:block;color:var(--muted);font-size:11px;font-weight:500;margin-top:1px}
+    .tag{border:1px solid #2b85c94d;background:#15304a80;color:#8fd7ff;padding:7px 12px;border-radius:999px;font-size:11px}
+    .hero{padding:58px 0 35px;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:25px}
+    .eyebrow{color:var(--cyan);font-size:12px;font-weight:700;letter-spacing:1.5px}
+    h1{font-size:clamp(34px,6vw,58px);line-height:1.25;margin:13px 0 9px;font-weight:900}
+    h1 span{background:linear-gradient(90deg,#65d8ff,#438fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .sub{color:var(--muted);font-size:14px;line-height:2;margin:0}
+    .hero-card{border:1px solid var(--line);border-radius:22px;padding:20px;background:linear-gradient(145deg,#142943cc,#0d1728cc);box-shadow:0 18px 55px #0003}
+    .hero-card .big{font-size:32px;font-weight:900;color:#8bd8ff}
+    .hero-card p{color:var(--muted);font-size:12px;margin:2px 0 0}
+    .hero-card .rule{height:1px;background:var(--line);margin:15px 0}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:15px 0 18px}
+    h2{font-size:20px;margin:0 0 4px}
+    .section-head p{font-size:12px;color:var(--muted);margin:0}
+    .count{font-size:12px;color:#a8c8e8;background:#13243a;border:1px solid var(--line);padding:7px 11px;border-radius:10px}
+    .tools{display:flex;gap:10px;margin-bottom:20px}
+    .search{width:100%;background:#0e1929;border:1px solid var(--line);color:var(--text);border-radius:13px;padding:13px 15px;font:inherit;font-size:13px;outline:none}
+    .search:focus{border-color:#399ce9;box-shadow:0 0 0 3px #399ce91a}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;padding-bottom:65px}
+    .video-card{background:linear-gradient(155deg,#132239,#0e1726);border:1px solid var(--line);border-radius:19px;overflow:hidden;transition:.25s;min-width:0}
+    .video-card:hover{transform:translateY(-4px);border-color:#398dd966;box-shadow:0 15px 35px #0004}
+    .thumb{height:155px;background:radial-gradient(circle at 75% 30%,#22588a88,transparent 35%),linear-gradient(135deg,#142d49,#0a1424);display:grid;place-items:center;position:relative;overflow:hidden}
+    .thumb:before,.thumb:after{content:"";position:absolute;border:1px solid #76caff1c;border-radius:50%;width:180px;height:180px}
+    .thumb:after{width:245px;height:245px}
+    .play{z-index:1;width:55px;height:55px;border-radius:50%;display:grid;place-items:center;background:#58baff;color:#061323;box-shadow:0 0 0 9px #58baff20;font-size:21px;padding-right:2px}
+    .lesson{position:absolute;top:13px;right:13px;background:#071321b8;border:1px solid #ffffff20;border-radius:8px;padding:5px 9px;font-size:10px;color:#b9e5ff}
+    .duration{position:absolute;bottom:11px;left:12px;background:#050b14c9;border-radius:6px;padding:4px 7px;font-size:10px;color:#d9e8f7}
+    .info{padding:15px}
+    .info h3{font-size:15px;margin:0 0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .meta{display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--muted);font-size:11px}
+    .date{display:flex;align-items:center;gap:6px}
+    .watch{margin-top:15px;width:100%;border:1px solid #318de04a;background:#153353;color:#bce5ff;border-radius:10px;padding:10px;font:inherit;font-size:12px;font-weight:700;cursor:pointer;transition:.2s}
+    .watch:hover{background:#1b4770}
+    .empty{display:none;grid-column:1/-1;text-align:center;padding:45px 15px;color:var(--muted);border:1px dashed var(--line);border-radius:16px}
+    footer{border-top:1px solid var(--line);padding:20px 0 28px;color:#70839f;font-size:11px;text-align:center}
+    .modal{position:fixed;inset:0;background:#02060ddc;backdrop-filter:blur(12px);z-index:5;display:none;align-items:center;justify-content:center;padding:20px}
+    .modal.open{display:flex}
+    .player-box{width:min(900px,100%);background:#0d1727;border:1px solid #ffffff20;border-radius:18px;overflow:hidden;box-shadow:0 25px 90px #0009}
+    .player-top{display:flex;align-items:center;justify-content:space-between;padding:13px 17px;gap:15px}
+    .player-top strong{font-size:14px}
+    .close{border:0;background:#1a2a40;color:#fff;width:34px;height:34px;border-radius:9px;font-size:20px;cursor:pointer}
+    video{display:block;width:100%;max-height:70vh;background:#000}
+    .hint{color:var(--muted);font-size:11px;padding:10px 16px 14px}
+    @media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr}.hero-card{max-width:320px}}
+    @media(max-width:560px){.wrap{width:min(100% - 24px,1120px)}.grid{grid-template-columns:1fr}.hero{padding-top:40px}.thumb{height:175px}.tag{display:none}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand"><div class="logo">ϟ</div><div>CLASS ARCHIVE<small>آرشیو ویدیوهای آموزشی</small></div></div>
+    <div class="tag">ELECTRICAL ENGINEERING · 01</div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">LEARNING • PRACTICE • PROGRESS</div>
+      <h1>مدار <span>۱</span></h1>
+      <p class="sub">آرشیو جلسات و ویدیوهای آموزشی<br>استاد شیرازی</p>
+    </div>
+    <div class="hero-card">
+      <div class="big" id="total">۰۱</div>
+      <p>ویدیوهای ثبت‌شده در آرشیو</p>
+      <div class="rule"></div>
+      <p>تمام جلسات، یک‌جا و همیشه در دسترس</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <div><h2>کتابخانه ویدیوها</h2><p>جلسه موردنظرت رو پیدا کن و آنلاین تماشا کن.</p></div>
+      <div class="count" id="countLabel">۱ ویدیو</div>
+    </div>
+    <div class="tools"><input class="search" id="search" type="search" placeholder="جست‌وجوی عنوان یا شماره جلسه..."></div>
+    <div class="grid" id="videoGrid"></div>
+  </section>
+</main>
+<footer><div class="wrap">مدار ۱ · استاد شیرازی <span style="color:#3f9ce9">✦</span> ساخته‌شده برای یادگیری بهتر</div></footer>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="player-box">
+    <div class="player-top"><strong id="playerTitle">پخش ویدیو</strong><button class="close" id="close" aria-label="بستن">×</button></div>
+    <video id="player" controls playsinline preload="metadata"></video>
+    <div class="hint">اگر ویدیو پخش نشد، آدرس فایل ویدیو را در فهرست پایین صفحه بررسی کن.</div>
+  </div>
+</div>
+
+<script>
+  /*
+    برای اضافه کردن ویدیو:
+    ۱) فایل را در مخزن GitHub مثلاً داخل پوشه videos آپلود کن.
+    ۲) یک مورد جدید به فهرست زیر اضافه کن.
+    ۳) مسیر را دقیقاً مطابق نام فایل بنویس.
+    مثال: src: "videos/session-02.mp4"
+  */
+  const videos = [
+    {
+      title: "جلسه اول – عنوان ویدیو را اینجا بنویس",
+      lesson: "جلسه ۰۱",
+      date: "۱۴۰۵/۰۹/۲۱",
+      src: "videos/session-01.mp4"
+    }
+  ];
+
+  const grid = document.getElementById('videoGrid');
+  const search = document.getElementById('search');
+  const modal = document.getElementById('modal');
+  const player = document.getElementById('player');
+
+  function render(list) {
+    grid.innerHTML = '';
+    document.getElementById('total').textContent = String(list.length).padStart(2,'0').replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+    document.getElementById('countLabel').textContent = `${list.length.toLocaleString('fa-IR')} ویدیو`;
+    if (!list.length) {
+      grid.innerHTML = '<div class="empty" style="display:block">ویدیویی با این عنوان پیدا نشد.</div>';
+      return;
+    }
+    list.forEach((v) => {
+      const card = document.createElement('article');
+      card.className = 'video-card';
+      const thumb = document.createElement('div');
+      thumb.className = 'thumb';
+      thumb.innerHTML = `<span class="lesson"></span><span class="play">▶</span><span class="duration">VIDEO</span>`;
+      thumb.querySelector('.lesson').textContent = v.lesson;
+      const info = document.createElement('div');
+      info.className = 'info';
+      const title = document.createElement('h3');
+      title.textContent = v.title;
+      const meta = document.createElement('div');
+      meta.className = 'meta';
+      meta.innerHTML = '<span class="date">▦ <span></span></span><span>مدار ۱</span>';
+      meta.querySelector('.date span').textContent = 'تاریخ آپلود: ' + v.date;
+      const btn = document.createElement('button');
+      btn.className = 'watch';
+      btn.textContent = '▶  تماشای ویدیو';
+      btn.addEventListener('click', () => openVideo(v));
+      thumb.addEventListener('click', () => openVideo(v));
+      thumb.style.cursor = 'pointer';
+      info.append(title, meta, btn);
+      card.append(thumb, info);
+      grid.append(card);
+    });
+  }
+
+  function openVideo(v) {
+    document.getElementById('playerTitle').textContent = v.title;
+    player.src = v.src;
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden','false');
+    player.play().catch(() => {});
+  }
+  function closeVideo() {
+    player.pause();
+    player.removeAttribute('src');
+    player.load();
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('close').addEventListener('click', closeVideo);
+  modal.addEventListener('click', e => { if (e.target === modal) closeVideo(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeVideo(); });
+  search.addEventListener('input', () => {
+    const q = search.value.trim().toLocaleLowerCase();
+    render(videos.filter(v => (v.title + ' ' + v.lesson).toLocaleLowerCase().includes(q)));
+  });
+  render(videos);
+</script>
+</body>
+</html>
